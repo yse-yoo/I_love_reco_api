@@ -1,0 +1,11 @@
+.venv/
+.env
+.flaskenv
+.DS_Store
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.log
+node_modules/
+dist/
